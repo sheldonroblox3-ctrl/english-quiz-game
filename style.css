@@ -1,0 +1,107 @@
+/* Reset and body */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #f6d365, #fda085);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+/* Container */
+#game-container {
+    text-align: center;
+    width: 90%;
+    max-width: 600px;
+}
+
+/* Heading */
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px rgba(255,255,255,0.3);
+}
+
+/* Game card */
+#game {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    padding: 30px 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Progress bar */
+#progress-container {
+    background: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 15px;
+    margin-bottom: 20px;
+}
+
+#progress-bar {
+    height: 100%;
+    width: 0%;
+    background: #4CAF50;
+    transition: width 0.4s ease;
+}
+
+/* Question card */
+#question-card {
+    background: #fff8f0;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Question text */
+#question {
+    font-size: 1.4em;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+button {
+    margin: 8px;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: #4CAF50;
+    color: white;
+    box-shadow: 0 5px #388E3C;
+}
+
+button:hover {
+    background-color: #45a049;
+    transform: translateY(-3px);
+    box-shadow: 0 8px #388E3C;
+}
+
+/* Feedback text */
+#feedback {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Score */
+#score {
+    font-size: 1.3em;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Shake animation for wrong answers */
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
